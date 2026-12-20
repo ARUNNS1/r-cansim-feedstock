@@ -3,7 +3,7 @@
 
 package:
   name: r-cansim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7b69584b56ac4c33a797d9d384fa44a294d26c854d2a6819607a746a6494ff34
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
